@@ -85,4 +85,58 @@ EXAMPLES = [
             "space": "O(1)",
         },
     },
+    {
+        "title": "Number of Islands",
+        "code": """class Solution {
+    public int numIslands(char[][] grid) {
+        int m = grid.length, n = grid[0].length, count = 0;
+        boolean[][] visited = new boolean[m][n];
+
+        for(int i = 0; i < m; i ++){
+            for(int j = 0; j < n; j ++){
+                if(!visited[i][j] && grid[i][j] == '1'){
+                    count ++;
+                    bfs(grid, visited, i, j);
+                }
+            }
+        }
+
+        return count;
+    }
+
+    private void bfs(char[][] grid, boolean[][] visited, int row, int column){
+        Queue<int[]> queue = new LinkedList<>();
+        int[][] directions = new int[][]{{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
+
+        queue.add(new int[]{row, column});
+        visited[row][column] = true;
+
+        while(!queue.isEmpty()){
+            int[] popped = queue.poll();
+            int x = popped[0], y = popped[1];
+
+            for(int[] direction: directions){
+                int newX = x + direction[0], newY = y + direction[1];
+
+                if(newX >= 0 && newX < grid.length && newY >= 0 && newY < grid[0].length && !visited[newX][newY] && grid[newX][newY] == '1'){
+                    queue.add(new int[]{newX, newY});
+                    visited[newX][newY] = true;
+                }
+            }
+        }
+    }
+}""",
+        "summary": {
+            "techniques": ["graph bfs"],
+            "key_insight": "Every cell in a group can be reached from any other cell in it. So exploring fully from one unvisited cell marks its whole group, and the number of explorations started equals the number of groups.",
+            "signals": [
+                "2D grid where each cell is one of two types",
+                "count the separate groups of touching cells",
+                "cells connect only horizontally and vertically",
+            ],
+            "approach": "Go through every cell. When an unvisited '1' is found, increase the count and run a queue-based BFS in 4 directions that marks every connected '1' as visited.",
+            "time": "O(m * n)",
+            "space": "O(m * n)",
+        },
+    },
 ]
