@@ -12,7 +12,8 @@ MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 client = genai.Client(
     api_key=os.environ["GEMINI_API_KEY"],
     http_options=types.HttpOptions(
-        retry_options=types.HttpRetryOptions(attempts=6, initial_delay=2, max_delay=60)
+        timeout=30_000,  # milliseconds
+        retry_options=types.HttpRetryOptions(attempts=6, initial_delay=2, max_delay=60),
     ),
 )
 
