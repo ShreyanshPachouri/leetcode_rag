@@ -23,7 +23,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (personal-dsa-memory; own-data export)",
 }
 
-MIN_DELAY = 1.0  # seconds to wait before every request
+MIN_DELAY = 0.5  # seconds to wait before every request
 
 def _should_retry(exc: BaseException) -> bool:
     if isinstance(exc, httpx.TransportError):
