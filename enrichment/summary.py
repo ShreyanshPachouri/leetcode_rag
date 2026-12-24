@@ -2,14 +2,11 @@ from pydantic import BaseModel, Field, field_validator
 
 from techniques import TECHNIQUES
 
-class Summary(BaseModel):
+class Guess(BaseModel):
     techniques: list[str] = Field(min_length=1, max_length=3)
     key_insight: str = Field(min_length=1)
     signals: list[str] = Field(min_length=2, max_length=3)
-    approach: str = Field(min_length=1)
-    time: str = Field(min_length=1)
-    space: str = Field(min_length=1)
-
+    
     @field_validator("techniques")
     @classmethod
     def must_be_in_list(cls, names: list[str]) -> list[str]:
@@ -21,6 +18,10 @@ class Summary(BaseModel):
             names = [name for name in names if name != "linear scan"]
         return names
 
+class Summary(Guess):
+    approach: str = Field(min_length=1)
+    time: str = Field(min_length=1)
+    space: str = Field(min_length=1)
 
 if __name__ == "__main__":
     from examples import EXAMPLES

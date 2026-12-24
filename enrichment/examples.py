@@ -1,6 +1,7 @@
 EXAMPLES = [
     {
         "title": "Find All Lonely Numbers in the Array",
+        "statement": "You are given an integer array nums. Call a number lonely if it occurs a single time and neither the number one below it nor the number one above it is in the array. Return every lonely number, in any order. Limits: up to 100,000 elements, values from 0 to 1,000,000.",
         "code": """class Solution {
     public List<Integer> findLonely(int[] nums) {
         HashMap<Integer, Integer> map = new HashMap<>();
@@ -34,6 +35,7 @@ EXAMPLES = [
     },
     {
         "title": "Valid Mountain Array",
+        "statement": "Given an integer array arr, decide whether it is a mountain. A mountain has at least 3 elements, climbs strictly up to some peak that is not at either end, and then goes strictly down to the last element. Limits: up to 10,000 elements.",
         "code": """class Solution {
     public boolean validMountainArray(int[] arr) {
         if(arr.length < 3){
@@ -87,6 +89,7 @@ EXAMPLES = [
     },
     {
         "title": "Number of Islands",
+        "statement": "You get an m x n grid of characters, '1' for land and '0' for water. An island is a set of land cells joined horizontally or vertically, surrounded by water. Return how many islands the grid has. Limits: m and n up to 300.",
         "code": """class Solution {
     public int numIslands(char[][] grid) {
         int m = grid.length, n = grid[0].length, count = 0;
