@@ -10,6 +10,7 @@ from embed_all import to_text
 from metrics import K, score, technique_tags
 from pg import connect
 from bm25 import to_words
+from hybrid import HYBRID
 
 STATEMENTS = Path("data/statements.json")
 GUESSES = Path("data/guesses.json")
@@ -27,32 +28,6 @@ KEYWORD = """
 SELECT title, tags FROM solutions
 WHERE slug != %(slug)s
 ORDER BY words <@> to_bm25query(to_tsvector('english', %(words)s::text), 'solutions_bm25')
-LIMIT %(limit)s
-"""
-
-# each list gives a solution 1 / (60 + its place), so agreeing lists win
-HYBRID = """
-WITH by_meaning AS (
-    SELECT slug, row_number() OVER (ORDER BY embedding <=> %(vector)s::vector) AS place
-    FROM solutions
-    WHERE slug != %(slug)s
-    ORDER BY place
-    LIMIT 50
-),
-by_words AS (
-    SELECT slug, row_number() OVER (
-        ORDER BY words <@> to_bm25query(to_tsvector('english', %(words)s::text), 'solutions_bm25')
-    ) AS place
-    FROM solutions
-    WHERE slug != %(slug)s
-    ORDER BY place
-    LIMIT 50
-)
-SELECT title, tags
-FROM by_meaning m
-FULL JOIN by_words w USING (slug)
-JOIN solutions USING (slug)
-ORDER BY coalesce(1.0 / (60 + m.place), 0) + coalesce(1.0 / (60 + w.place), 0) DESC, slug
 LIMIT %(limit)s
 """
 
@@ -122,10 +97,10 @@ if __name__ == "__main__":
             }
 
             rows = conn.execute(query, params).fetchall()
-            scores[slug] = score(wanted[slug], [technique_tags(tags) for _, tags in rows])
+            scores[slug] = score(wanted[slug], [technique_tags(tags) for _, tags, *_ in rows])
             if scores[slug]["hit"] == 0:
                 print(f"\nMISS {slug} {sorted(wanted[slug])}")
-                for title, tags in rows:
+                for title, tags, *_ in rows:
                     print(f"     {title} {tags}")
 
     print(f"\n{mode}: {len(scores)} problems scored")

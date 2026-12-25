@@ -3,33 +3,36 @@ from pathlib import Path
 
 sys.path.append("enrichment")
 
+from bm25 import to_words
 from embed import embed
 from embed_all import to_text
 from guess import guess
+from hybrid import HYBRID
 from pg import connect
 from summary import Guess
 
-QUERY = """
-SELECT frontend_id, title, difficulty, summary, embedding <=> %(vector)s::vector AS distance
-FROM solutions
-WHERE embedding IS NOT NULL
-ORDER BY distance
-LIMIT %(limit)s
-"""
 
-def search(text: str, limit: int = 5) -> list[tuple]:
-    vector = embed([text], "RETRIEVAL_QUERY")[0]
+def search(text: str, words: str, limit: int = 5) -> list[tuple]:
+    params = {
+        "slug": "",  # nothing to hide, unlike in the evaluation
+        "vector": embed([text], "RETRIEVAL_QUERY")[0],
+        "words": words,
+        "limit": limit,
+    }
     with connect() as conn:
-        return conn.execute(QUERY, {"vector": vector, "limit": limit}).fetchall()
+        return conn.execute(HYBRID, params).fetchall()
+
 
 def find_similar(statement: str, limit: int = 5) -> tuple[Guess, list[tuple]]:
     guessed = guess(statement)
-    return guessed, search(to_text(guessed.model_dump()), limit)
+    summary = guessed.model_dump()
+    return guessed, search(to_text(summary), to_words(summary), limit)
+
 
 if __name__ == "__main__":
     statement = Path(sys.argv[1]).read_text(encoding="utf-8")
     guessed, results = find_similar(statement)
     print(f"Guess: {', '.join(guessed.techniques)}\n{guessed.key_insight}\n")
-    for number, title, difficulty, summary, distance in results:
-        print(f"{distance:.3f}  {number}. {title} ({difficulty})")
-        print(f"       {', '.join(summary['techniques'])}")
+    for title, tags, number, difficulty, summary in results:
+        print(f"{number}. {title} ({difficulty})")
+        print(f"     {', '.join(summary['techniques'])}")
