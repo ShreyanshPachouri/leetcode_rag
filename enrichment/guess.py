@@ -6,9 +6,14 @@ from guess_prompt import build_guess_prompt
 from llm import generate_json
 from summary import Guess
 
-def guess(statement: str) -> Guess:
-    answer = generate_json(build_guess_prompt(statement))
-    return Guess.model_validate(answer)
+def guess(statement: str, attempts: int = 2) -> Guess:
+    prompt = build_guess_prompt(statement)
+    for attempt in range(1, attempts + 1):
+        try:
+            return Guess.model_validate(generate_json(prompt))
+        except ValueError:
+            if attempt == attempts:
+                raise
 
 
 if __name__ == "__main__":
