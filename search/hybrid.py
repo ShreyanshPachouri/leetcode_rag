@@ -16,7 +16,7 @@ by_words AS (
     ORDER BY place
     LIMIT 50
 )
-SELECT title, tags, frontend_id, difficulty, summary
+SELECT title, tags, frontend_id, difficulty, summary, code
 FROM by_meaning m
 FULL JOIN by_words w USING (slug)
 JOIN solutions USING (slug)
