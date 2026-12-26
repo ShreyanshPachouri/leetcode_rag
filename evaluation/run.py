@@ -10,7 +10,7 @@ from embed_all import to_text
 from metrics import K, score, technique_tags
 from pg import connect
 from bm25 import to_words
-from hybrid import HYBRID
+from hybrid import HYBRID, NO_FILTERS
 
 STATEMENTS = Path("data/statements.json")
 GUESSES = Path("data/guesses.json")
@@ -90,6 +90,7 @@ if __name__ == "__main__":
     with connect() as conn:
         for slug in wanted:
             params = {
+                **NO_FILTERS,
                 "slug": slug,
                 "vector": vectors[slug],
                 "words": to_words(guesses[slug]),

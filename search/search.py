@@ -7,13 +7,14 @@ from bm25 import to_words
 from embed import embed
 from embed_all import to_text
 from guess import guess
-from hybrid import HYBRID
+from hybrid import HYBRID, NO_FILTERS
 from pg import connect
 from summary import Guess
 from psycopg.rows import dict_row
 
-def search(text: str, words: str, limit: int = 5, hide: str = "") -> list[dict]:
+def search(text: str, words: str, limit: int = 5, hide: str = "", filters: dict = NO_FILTERS) -> list[dict]:
     params = {
+        **filters,
         "slug": hide,  # a solved problem must not find itself when we test with it
         "vector": embed([text], "RETRIEVAL_QUERY")[0],
         "words": words,
