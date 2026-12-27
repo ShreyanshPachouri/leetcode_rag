@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 from hints_prompt import build_hints_prompt
-from llm import generate_json
+from llm import BadAnswer, generate_json
 
 class Hints(BaseModel):
     solution: str = Field(min_length=1)  # never shown, makes the LLM solve it first
@@ -21,7 +21,7 @@ def write_hints(statement: str, matches: list[dict], attempts: int = 2) -> Hints
             return hints
         except ValueError:
             if attempt == attempts:
-                raise
+                raise BadAnswer(str(error)) from error
 
 if __name__ == "__main__":
     good = {

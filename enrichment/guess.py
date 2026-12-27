@@ -3,8 +3,8 @@ import sys
 from pathlib import Path
 
 from guess_prompt import build_guess_prompt
-from llm import generate_json
 from summary import Guess
+from llm import BadAnswer, generate_json
 
 def guess(statement: str, attempts: int = 2) -> Guess:
     prompt = build_guess_prompt(statement)
@@ -13,7 +13,7 @@ def guess(statement: str, attempts: int = 2) -> Guess:
             return Guess.model_validate(generate_json(prompt))
         except ValueError:
             if attempt == attempts:
-                raise
+               raise BadAnswer(str(error)) from error
 
 
 if __name__ == "__main__":

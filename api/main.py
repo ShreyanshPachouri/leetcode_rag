@@ -1,8 +1,11 @@
 import sys
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, Query
-from pydantic import BaseModel, Field  
+from fastapi import FastAPI, Query, Request
+from pydantic import BaseModel, Field 
+from fastapi.responses import JSONResponse
+from google.genai.errors import APIError
+from httpx2 import TransportError     # under the APIError import
 
 sys.path.append("search")
 
@@ -10,8 +13,20 @@ from browse import browse
 from by_number import by_number
 from search import find_similar, search
 from hints import write_hints
+from llm import BadAnswer             # under the search import 
 
 app = FastAPI()
+
+@app.exception_handler(APIError)
+@app.exception_handler(BadAnswer)
+@app.exception_handler(TransportError)
+def gemini_failed(request: Request, error: Exception) -> JSONResponse:
+    print("Gemini error:", error)
+    if isinstance(error, APIError) and error.code == 429:
+        message = "The free AI limit is used up for now. Please try again later."
+    else:
+        message = "The AI service is not responding. Please try again in a minute."
+    return JSONResponse({"detail": message}, status_code=503)
 
 class Problem(BaseModel):
     model_config = {"str_strip_whitespace": True}
