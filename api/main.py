@@ -7,7 +7,9 @@ from pydantic import BaseModel, Field
 sys.path.append("search")
 
 from browse import browse
+from by_number import by_number
 from search import find_similar, search
+from hints import write_hints
 
 app = FastAPI()
 
@@ -15,6 +17,9 @@ class Problem(BaseModel):
     model_config = {"str_strip_whitespace": True}
 
     statement: str = Field(min_length=100, max_length=10_000)
+
+class HintsRequest(Problem):
+    numbers: list[str] = Field(max_length=5)
 
 @app.get("/solutions")
 def solutions(
@@ -32,3 +37,8 @@ def solutions(
 def similar(problem: Problem) -> dict:
     guessed, matches = find_similar(problem.statement)
     return {"guess": guessed, "matches": matches}
+
+@app.post("/hints")
+def hints(request: HintsRequest) -> dict:
+    matches = by_number(request.numbers)
+    return write_hints(request.statement, matches).model_dump(exclude={"solution"})
