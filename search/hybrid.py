@@ -20,7 +20,7 @@ by_words AS (
         ORDER BY words <@> to_bm25query(to_tsvector('english', %(words)s::text), 'solutions_bm25')
     ) AS place
     FROM solutions
-    WHERE slug != %(slug)s AND {FILTERS}
+    WHERE slug != %(slug)s AND {FILTERS} AND (words <@> to_bm25query(to_tsvector('english', %(words)s::text), 'solutions_bm25')) < 0
     ORDER BY place
     LIMIT 50
 )
