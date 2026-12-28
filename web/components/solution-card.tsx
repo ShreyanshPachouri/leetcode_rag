@@ -12,9 +12,9 @@ import {
 import type { Difficulty, Solution } from "@/lib/types";
 
 const DIFFICULTY_COLORS: Record<Difficulty, string> = {
-  Easy: "bg-emerald-100 text-emerald-800",
-  Medium: "bg-amber-100 text-amber-800",
-  Hard: "bg-red-100 text-red-800",
+  Easy: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300",
+  Medium: "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300",
+  Hard: "bg-red-100 text-red-800 dark:bg-red-950 dark:text-red-300",
 };
 
 function failedText(count: number) {
