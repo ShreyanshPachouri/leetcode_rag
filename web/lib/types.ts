@@ -16,3 +16,8 @@ export type Solution = {
     space: string;
   };
 };
+
+export type SimilarResult = {
+  guess: { techniques: string[]; key_insight: string; signals: string[] };
+  matches: Solution[];
+};

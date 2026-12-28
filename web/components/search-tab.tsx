@@ -32,7 +32,7 @@ function heading({ solutions, byText }: Results) {
   return `${solutions.length} found, most failed attempts first`;
 }
 
-export function SearchTab() {
+export function SearchTab({ onFullProblem }: { onFullProblem: (text: string) => void }) {
   const [filters, setFilters] = useState(NO_FILTERS);
   const [results, setResults] = useState<Results | null>(null);
   const [error, setError] = useState("");
@@ -75,9 +75,20 @@ export function SearchTab() {
         </div>
 
         {tooLong && (
-          <p className="text-sm text-destructive">
-            This looks like a full problem. Keep the search under {MAX_TEXT} characters.
-          </p>
+          <div className="flex flex-wrap items-center gap-2 text-sm">
+            This looks like a full problem.
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={() => {
+                onFullProblem(filters.text);
+                change({ text: "" });
+              }}
+            >
+              Find similar problems instead
+            </Button>
+          </div>
         )}
 
         <div className="flex flex-wrap items-center gap-3">
