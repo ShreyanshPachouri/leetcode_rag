@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, type ClipboardEvent, type FormEvent } from "react";
 
 import { SolutionCard } from "@/components/solution-card";
 import { Button } from "@/components/ui/button";
@@ -44,6 +44,14 @@ export function SearchTab({ onFullProblem }: { onFullProblem: (text: string) => 
     setFilters((current) => ({ ...current, ...changes }));
   }
 
+  // a one-line input drops line breaks, so keep a pasted problem as it was copied
+  function handlePaste(event: ClipboardEvent<HTMLInputElement>) {
+    const pasted = event.clipboardData.getData("text");
+    if (pasted.trim().length <= MAX_TEXT) return;
+    event.preventDefault();
+    change({ text: pasted });
+  }
+
   async function handleSubmit(event: FormEvent) {
     event.preventDefault();
     setLoading(true);
@@ -68,6 +76,7 @@ export function SearchTab({ onFullProblem }: { onFullProblem: (text: string) => 
             placeholder="Optional: shortest path with a limit on stops"
             value={filters.text}
             onChange={(event) => change({ text: event.target.value })}
+            onPaste={handlePaste}
           />
           <Button type="submit" disabled={loading || tooLong}>
             Search

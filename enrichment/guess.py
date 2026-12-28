@@ -11,7 +11,7 @@ def guess(statement: str, attempts: int = 2) -> Guess:
     for attempt in range(1, attempts + 1):
         try:
             return Guess.model_validate(generate_json(prompt))
-        except ValueError:
+        except ValueError as error:
             if attempt == attempts:
                raise BadAnswer(str(error)) from error
 

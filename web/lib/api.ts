@@ -1,4 +1,4 @@
-import type { Difficulty, SimilarResult, Solution } from "@/lib/types";
+import type { Difficulty, Hints, SimilarResult, Solution } from "@/lib/types";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL;
 
@@ -42,5 +42,13 @@ export function findSimilar(statement: string) {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ statement }),
+  });
+}
+
+export function getHints(statement: string, numbers: string[]) {
+  return request<Hints>("/hints", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ statement, numbers }),
   });
 }

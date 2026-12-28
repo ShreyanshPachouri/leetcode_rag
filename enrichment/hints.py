@@ -19,7 +19,7 @@ def write_hints(statement: str, matches: list[dict], attempts: int = 2) -> Hints
             if hints.past_problem not in allowed:
                 raise ValueError(f"not one of the matches: {hints.past_problem}")
             return hints
-        except ValueError:
+        except ValueError as error:
             if attempt == attempts:
                 raise BadAnswer(str(error)) from error
 
