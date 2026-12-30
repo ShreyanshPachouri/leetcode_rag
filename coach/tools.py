@@ -3,6 +3,7 @@ import sys
 sys.path.append("search")
 
 from browse import browse
+from plan import submit_plan
 from search import search
 from unsolved import unsolved
 from weak import avoided_topics, struggled_topics
@@ -55,7 +56,7 @@ def get_unsolved_problems(tag: str, difficulty: str | None = None) -> dict:
     """
     return {"unsolved": unsolved(tag, difficulty)}
 
-TOOLS = {tool.__name__: tool for tool in [get_weak_topics, search_my_solutions, get_unsolved_problems]}
+TOOLS = {tool.__name__: tool for tool in [get_weak_topics, search_my_solutions, get_unsolved_problems, submit_plan]}
 
 if __name__ == "__main__":
     print(get_weak_topics()["struggled"][0])
