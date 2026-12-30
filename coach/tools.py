@@ -2,6 +2,7 @@ import sys
 
 sys.path.append("search")
 
+from browse import browse
 from search import search
 from unsolved import unsolved
 from weak import avoided_topics, struggled_topics
@@ -12,18 +13,28 @@ def get_weak_topics() -> dict:
     'struggled' lists topics where they fail more than usual. extra_failed is the
     extra failed attempts per problem, compared with their average for that difficulty.
     'avoided' lists topics where they solved the smallest share of the available problems.
+    'on_both' names the topics that appear in both lists.
     """
-    return {"struggled": struggled_topics(), "avoided": avoided_topics()}
+    struggled = struggled_topics()
+    avoided = avoided_topics()
+    avoided_tags = [row["tag"] for row in avoided]
+    on_both = [row["tag"] for row in struggled if row["tag"] in avoided_tags]
+    return {"on_both": on_both, "struggled": struggled, "avoided": avoided}
 
-def search_my_solutions(text: str, difficulty: str | None = None, tag: str | None = None) -> dict:
+def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str | None = None) -> dict:
     """Search the problems the user has already solved, to see what they know.
 
     Args:
         text: a technique or idea in a few words, such as "shortest path with weights".
+            Leave out to get the problems they failed the most.
         difficulty: "Easy", "Medium" or "Hard". Leave out for all three.
         tag: only return problems with this exact LeetCode topic, such as "Dynamic Programming".
     """
-    rows = search(text, text, limit=8, filters={"difficulty": difficulty, "tag": tag, "min_failed": 0})
+    if text.strip():
+        filters = {"difficulty": difficulty, "tag": tag, "min_failed": 0}
+        rows = search(text, text, limit=8, filters=filters)
+    else:
+        rows = browse(difficulty, tag, limit=8)
     return {"solved": [
         {
             "frontend_id": row["frontend_id"],

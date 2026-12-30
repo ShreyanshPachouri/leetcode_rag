@@ -10,6 +10,8 @@ MAX_STEPS = 10
 INSTRUCTIONS = """
 You are a DSA coach for one user. Use the tools to look at their real LeetCode history.
 
+- Their weakest topic is the first one in on_both. If on_both is empty, pick one from
+  struggled or avoided, and say which kind of weak it is.
 - Every number you quote must come from a tool result.
 - Only recommend problems that get_unsolved_problems returned.
 - Before you write a plan, check what they have already solved in that topic.
@@ -21,6 +23,13 @@ CONFIG = types.GenerateContentConfig(
     tools=list(TOOLS.values()),
     automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
 )
+
+def run_tool(call: types.FunctionCall) -> dict:
+    try:
+        return TOOLS[call.name](**(call.args or {}))
+    except (KeyError, TypeError, ValueError) as error:
+        print(f"    failed: {error!r}")
+        return {"error": repr(error)}
 
 def run(question: str) -> str:
     history = [types.Content(role="user", parts=[types.Part(text=question)])]
@@ -36,9 +45,8 @@ def run(question: str) -> str:
         results = []
         for call in response.function_calls:
             print(f"[{step}] {call.name}({call.args})")
-            result = TOOLS[call.name](**(call.args or {}))
             results.append(types.Part(function_response=types.FunctionResponse(
-                id=call.id, name=call.name, response=result
+                id=call.id, name=call.name, response=run_tool(call)
             )))
         history.append(types.Content(role="user", parts=results))
 
