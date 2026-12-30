@@ -1,0 +1,49 @@
+import sys
+
+from google.genai import types
+
+from tools import TOOLS
+from llm import MODEL, client
+
+MAX_STEPS = 10
+
+INSTRUCTIONS = """
+You are a DSA coach for one user. Use the tools to look at their real LeetCode history.
+
+- Every number you quote must come from a tool result.
+- Only recommend problems that get_unsolved_problems returned.
+- Before you write a plan, check what they have already solved in that topic.
+- For each problem you recommend, give its number, title, difficulty and one line on why.
+"""
+
+CONFIG = types.GenerateContentConfig(
+    system_instruction=INSTRUCTIONS,
+    tools=list(TOOLS.values()),
+    automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
+)
+
+def run(question: str) -> str:
+    history = [types.Content(role="user", parts=[types.Part(text=question)])]
+
+    for step in range(1, MAX_STEPS + 1):
+        response = client.models.generate_content(model=MODEL, contents=history, config=CONFIG)
+
+        if not response.function_calls:
+            return response.text
+
+        history.append(response.candidates[0].content)
+
+        results = []
+        for call in response.function_calls:
+            print(f"[{step}] {call.name}({call.args})")
+            result = TOOLS[call.name](**(call.args or {}))
+            results.append(types.Part(function_response=types.FunctionResponse(
+                id=call.id, name=call.name, response=result
+            )))
+        history.append(types.Content(role="user", parts=results))
+
+    return f"Stopped after {MAX_STEPS} steps without an answer."
+
+if __name__ == "__main__":
+    question = " ".join(sys.argv[1:]) or "Find my weakest pattern and give me a 5-problem plan."
+    print(run(question))
