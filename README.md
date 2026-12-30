@@ -10,7 +10,7 @@ A RAG app over the 1,236 LeetCode problems I have solved in Java. Paste a new pr
 
 Two problems can share a technique and look nothing alike. One is about bananas, the other about shipping packages, and both are binary search on the answer.
 
-Searching by the text of a problem finds similar *stories*. This app searches by the *idea* behind the solution. On 377 test problems, **79% of its suggestions share a technique tag with the new problem**, against 68% when searching with the raw problem text and 21% when picking at random.
+Searching by the text of a problem finds similar *stories*. This app searches by the *idea* behind the solution. On 377 test problems, **79% of its suggestions share a technique tag with the new problem**, (4 of the 5 suggestions made by the app for every problem) against 68% when searching with the raw problem text and 21% when picking at random.
 
 ## Features
 
