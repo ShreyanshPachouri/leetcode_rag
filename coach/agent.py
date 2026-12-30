@@ -33,14 +33,15 @@ def run_tool(call: types.FunctionCall) -> dict:
         print(f"    failed: {error!r}")
         return {"error": repr(error)}
 
-def run(question: str) -> str | dict:
+def run(question: str) -> dict:
     history = [types.Content(role="user", parts=[types.Part(text=question)])]
+    steps = []
 
     for step in range(1, MAX_STEPS + 1):
         response = client.models.generate_content(model=MODEL, contents=history, config=CONFIG)
 
         if not response.function_calls:
-            return response.text
+            return {"answer": response.text, "llm_calls": step, "steps": steps}
 
         history.append(response.candidates[0].content)
 
@@ -48,16 +49,19 @@ def run(question: str) -> str | dict:
         for call in response.function_calls:
             print(f"[{step}] {call.name}({call.args})")
             result = run_tool(call)
+            steps.append({"tool": call.name, "args": call.args, "result": result})
             if call.name == "submit_plan" and "error" not in result:
-                return result
+                return {"answer": result, "llm_calls": step, "steps": steps}
             results.append(types.Part(function_response=types.FunctionResponse(
                 id=call.id, name=call.name, response=result
             )))
         history.append(types.Content(role="user", parts=results))
 
-    return f"Stopped after {MAX_STEPS} steps without an answer."
+    return {"answer": None, "llm_calls": MAX_STEPS, "steps": steps}
 
 if __name__ == "__main__":
     question = " ".join(sys.argv[1:]) or "Find my weakest pattern and give me a 5-problem plan."
-    answer = run(question)
-    print(answer if isinstance(answer, str) else json.dumps(answer, indent=2))
+    record = run(question)
+    answer = record["answer"]
+    print(json.dumps(answer, indent=2) if isinstance(answer, dict) else answer)
+    print(f"\n{record['llm_calls']} LLM calls, {len(record['steps'])} tool calls")

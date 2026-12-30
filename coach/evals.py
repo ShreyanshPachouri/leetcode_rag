@@ -1,0 +1,67 @@
+import json
+import re
+import sys
+from pathlib import Path
+
+from agent import run
+from tools import get_weak_topics
+from pg import connect
+
+OUT = Path("data/coach_runs.json")
+
+def solved_count(tag: str) -> int:
+    with connect() as conn:
+        return conn.execute("SELECT count(*) FROM solutions WHERE %s = ANY(tags)", [tag]).fetchone()[0]
+
+def weakest_topics() -> list[str]:
+    weak = get_weak_topics()
+    if weak["on_both"]:
+        return weak["on_both"][:1]
+    return [row["tag"] for row in weak["struggled"] + weak["avoided"]]
+
+def check_plan(answer, topics: list[str], count: int, difficulty: str | None = None) -> list[str]:
+    if not isinstance(answer, dict):
+        return ["no plan submitted"]
+    mistakes = []
+    if answer["topic"] not in topics:
+        mistakes.append(f"topic is {answer['topic']}, expected {' or '.join(topics)}")
+    if len(answer["problems"]) != count:
+        mistakes.append(f"{len(answer['problems'])} problems, expected {count}")
+    if difficulty and any(problem["difficulty"] != difficulty for problem in answer["problems"]):
+        mistakes.append(f"not all {difficulty}")
+    return mistakes
+
+def check_count(answer, tag: str) -> list[str]:
+    if not isinstance(answer, str):
+        return ["no text answer"]
+    expected = solved_count(tag)
+    if not re.search(rf"\b{expected}\b", answer):
+        return [f"never says {expected} solved"]
+    return []
+
+CASES = [
+    ("Find my weakest pattern and give me a 5-problem plan.",
+     lambda answer: check_plan(answer, weakest_topics(), 5)),
+    ("Give me 3 Medium Trie problems to practise.",
+     lambda answer: check_plan(answer, ["Trie"], 3, "Medium")),
+    ("How many Binary Search problems have I solved?",
+     lambda answer: check_count(answer, "Binary Search")),
+    ("How many Two Pointers problems have I solved?",
+     lambda answer: check_count(answer, "Two Pointers")),
+]
+
+if __name__ == "__main__":
+    times = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+    records = []
+    for question, check in CASES:
+        for _ in range(times):
+            print(f"\n{question}")
+            record = run(question)
+            mistakes = check(record["answer"])
+            print("PASS" if not mistakes else f"FAIL: {'; '.join(mistakes)}")
+            records.append({"question": question, "mistakes": mistakes, **record})
+
+    OUT.write_text(json.dumps(records, indent=2), encoding="utf-8")
+    passed = sum(not record["mistakes"] for record in records)
+    calls = sum(record["llm_calls"] for record in records)
+    print(f"\n{passed}/{len(records)} passed, {calls} LLM calls")
