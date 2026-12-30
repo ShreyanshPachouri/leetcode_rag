@@ -18,6 +18,7 @@ query problemsetQuestionList($categorySlug: String, $limit: Int, $skip: Int, $fi
       titleSlug
       difficulty
       status
+      paidOnly: isPaidOnly
       topicTags { name }
     }
   }
@@ -26,7 +27,7 @@ query problemsetQuestionList($categorySlug: String, $limit: Int, $skip: Int, $fi
 
 PAGE_SIZE = 50
 
-def fetch_all_solved() -> list[dict]:
+def fetch_all(filters: dict) -> list[dict]:  # changed: was fetch_all_solved()
     questions = []
     skip = 0
     while True:
@@ -34,7 +35,7 @@ def fetch_all_solved() -> list[dict]:
             "categorySlug": "",
             "skip": skip,
             "limit": PAGE_SIZE,
-            "filters": {"status": "AC"},
+            "filters": filters,  # changed: was {"status": "AC"}
         })
         page = data["problemsetQuestionList"]
         questions.extend(page["questions"])
@@ -73,7 +74,7 @@ def save(conn, questions: list[dict]) -> None:
 
 if __name__ == "__main__":
     conn = connect()
-    questions = fetch_all_solved()
+    questions = fetch_all({"status": "AC"})  # changed: was fetch_all_solved()
     save(conn, questions)
     for difficulty, count in conn.execute(
         "SELECT difficulty, COUNT(*) FROM problems GROUP BY difficulty"
