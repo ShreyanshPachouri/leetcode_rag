@@ -1,6 +1,7 @@
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 from agent import run
@@ -8,6 +9,7 @@ from tools import get_weak_topics
 from pg import connect
 
 OUT = Path("data/coach_runs.json")
+SECONDS_PER_CALL = 5  # the free tier allows 15 calls a minute
 
 def solved_count(tag: str) -> int:
     with connect() as conn:
@@ -60,8 +62,9 @@ if __name__ == "__main__":
             mistakes = check(record["answer"])
             print("PASS" if not mistakes else f"FAIL: {'; '.join(mistakes)}")
             records.append({"question": question, "mistakes": mistakes, **record})
+            OUT.write_text(json.dumps(records, indent=2), encoding="utf-8")
+            time.sleep(SECONDS_PER_CALL * record["llm_calls"])
 
-    OUT.write_text(json.dumps(records, indent=2), encoding="utf-8")
     passed = sum(not record["mistakes"] for record in records)
     calls = sum(record["llm_calls"] for record in records)
     print(f"\n{passed}/{len(records)} passed, {calls} LLM calls")

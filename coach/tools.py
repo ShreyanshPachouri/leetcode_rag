@@ -22,9 +22,22 @@ def get_weak_topics() -> dict:
     on_both = [row["tag"] for row in struggled if row["tag"] in avoided_tags]
     return {"on_both": on_both, "struggled": struggled, "avoided": avoided}
 
-def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str | None = None) -> dict:
-    """Search the problems the user has already solved, to see what they know.
+def get_topic_stats(tag: str) -> dict:
+    """Get the user's totals for one topic, whether or not it is a weak one.
 
+    Args:
+        tag: the exact LeetCode topic, such as "Two Pointers".
+    """
+    struggled = {row["tag"]: row for row in struggled_topics(min_solved=1, limit=1000)}
+    avoided = {row["tag"]: row for row in avoided_topics(min_available=1, limit=1000)}
+    if tag not in avoided:
+        raise ValueError(f"there is no topic called {tag}")
+    return {**avoided[tag], **struggled.get(tag, {})}
+
+def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str | None = None) -> dict:
+    """Search the problems the user has already solved, to see what they know. 
+    Returns at most 8 problems, so never count them. Use get_topic_stats for totals.
+    
     Args:
         text: a technique or idea in a few words, such as "shortest path with weights".
             Leave out to get the problems they failed the most.
@@ -56,7 +69,7 @@ def get_unsolved_problems(tag: str, difficulty: str | None = None) -> dict:
     """
     return {"unsolved": unsolved(tag, difficulty)}
 
-TOOLS = {tool.__name__: tool for tool in [get_weak_topics, search_my_solutions, get_unsolved_problems, submit_plan]}
+TOOLS = {tool.__name__: tool for tool in [get_weak_topics, get_topic_stats, search_my_solutions, get_unsolved_problems, submit_plan]}
 
 if __name__ == "__main__":
     print(get_weak_topics()["struggled"][0])
