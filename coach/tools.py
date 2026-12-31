@@ -37,6 +37,8 @@ def get_topic_stats(tag: str) -> dict:
 def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str | None = None) -> dict:
     """Search the problems the user has already solved, to see what they know. 
     Returns at most 8 problems, so never count them. Use get_topic_stats for totals.
+    failed_attempts counts only the submissions that were not accepted. The number of
+    accepted ones, which can be more than 1, is not available.
     
     Args:
         text: a technique or idea in a few words, such as "shortest path with weights".

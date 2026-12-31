@@ -8,11 +8,12 @@ from google.genai import types
 load_dotenv()
 
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+TIMEOUT_SECONDS = int(os.environ.get("GEMINI_TIMEOUT", "30"))
 
 client = genai.Client(
     api_key=os.environ["GEMINI_API_KEY"],
     http_options=types.HttpOptions(
-        timeout=30_000,  # milliseconds
+        timeout= TIMEOUT_SECONDS * 1000,  # milliseconds,  # milliseconds
         retry_options=types.HttpRetryOptions(attempts=3, initial_delay=2, max_delay=60),
     ),
 )

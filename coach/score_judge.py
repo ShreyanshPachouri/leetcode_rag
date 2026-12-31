@@ -1,8 +1,8 @@
 import json
 import time
 
-from evals import SECONDS_PER_CALL
 from judge import ANSWERS, MARKS, judge
+SECONDS_PER_CALL = 12  # the full Flash models allow 5 calls a minute
 
 if __name__ == "__main__":
     answers = {row["id"]: row for row in json.loads(ANSWERS.read_text(encoding="utf-8"))}
@@ -21,7 +21,8 @@ if __name__ == "__main__":
                 false_alarms += mark["supported"]
                 print(f"\n[{answer_id}] {mark['claim']}")
                 print(f"    me: {mark['supported']}, judge: {verdict.supported}")
-                print(f"    {verdict.reason}")
+                print(f"    evidence: {verdict.evidence}")
+                print(f"    problem: {verdict.problem}")
         time.sleep(SECONDS_PER_CALL)
 
     supported = sum(mark["supported"] for mark in marks)
