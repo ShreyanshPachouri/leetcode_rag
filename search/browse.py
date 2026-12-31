@@ -4,7 +4,7 @@ from pg import connect
 from hybrid import FILTERS
 
 BROWSE = f"""
-SELECT title, tags, frontend_id, difficulty, failed_attempts, summary, code
+SELECT title, tags, frontend_id, difficulty, failed_attempts, total_attempts, summary, code
 FROM solutions
 WHERE {FILTERS}
 ORDER BY failed_attempts DESC, slug

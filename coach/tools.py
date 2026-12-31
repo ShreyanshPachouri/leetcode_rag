@@ -7,6 +7,7 @@ from plan import submit_plan
 from search import search
 from unsolved import unsolved
 from weak import avoided_topics, struggled_topics
+from by_number import by_number
 
 def get_weak_topics() -> dict:
     """Get the user's weakest LeetCode topics, from their real history.
@@ -34,11 +35,22 @@ def get_topic_stats(tag: str) -> dict:
         raise ValueError(f"there is no topic called {tag}")
     return {**avoided[tag], **struggled.get(tag, {})}
 
+def to_solved(row: dict) -> dict:
+    return {
+        "frontend_id": row["frontend_id"],
+        "title": row["title"],
+        "difficulty": row["difficulty"],
+        "failed_attempts": row["failed_attempts"],
+        "total_attempts": row["total_attempts"],
+        "techniques": row["summary"]["techniques"],
+    }
+
 def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str | None = None) -> dict:
     """Search the problems the user has already solved, to see what they know. 
     Returns at most 8 problems, so never count them. Use get_topic_stats for totals.
-    failed_attempts counts only the submissions that were not accepted. The number of
-    accepted ones, which can be more than 1, is not available.
+    To look up one problem by its number, use get_solved_problem.
+    total_attempts counts every submission on the problem, failed and accepted.
+    failed_attempts counts only the failed ones.
     
     Args:
         text: a technique or idea in a few words, such as "shortest path with weights".
@@ -51,16 +63,21 @@ def search_my_solutions(text: str = "", difficulty: str | None = None, tag: str 
         rows = search(text, text, limit=8, filters=filters)
     else:
         rows = browse(difficulty, tag, limit=8)
-    return {"solved": [
-        {
-            "frontend_id": row["frontend_id"],
-            "title": row["title"],
-            "difficulty": row["difficulty"],
-            "failed_attempts": row["failed_attempts"],
-            "techniques": row["summary"]["techniques"],
-        }
-        for row in rows
-    ]}
+    
+    return {"solved": [to_solved(row) for row in rows]}
+
+def get_solved_problem(number: int) -> dict:
+    """Get one problem the user has solved, by its LeetCode number.
+    total_attempts counts every submission on the problem, failed and accepted.
+    failed_attempts counts only the failed ones.
+
+    Args:
+        number: the problem's LeetCode number, such as 42.
+    """
+    rows = by_number([str(int(number))])
+    if not rows:
+        raise ValueError(f"problem {number} is not in the user's saved solutions")
+    return to_solved(rows[0])
 
 def get_unsolved_problems(tag: str, difficulty: str | None = None) -> dict:
     """Get up to 15 problems the user has NOT solved in one topic, easiest first.
@@ -71,7 +88,7 @@ def get_unsolved_problems(tag: str, difficulty: str | None = None) -> dict:
     """
     return {"unsolved": unsolved(tag, difficulty)}
 
-TOOLS = {tool.__name__: tool for tool in [get_weak_topics, get_topic_stats, search_my_solutions, get_unsolved_problems, submit_plan]}
+TOOLS = {tool.__name__: tool for tool in [get_weak_topics, get_topic_stats, search_my_solutions, get_solved_problem, get_unsolved_problems, submit_plan]}
 
 if __name__ == "__main__":
     print(get_weak_topics()["struggled"][0])

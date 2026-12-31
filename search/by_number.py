@@ -3,7 +3,7 @@ from psycopg.rows import dict_row
 from pg import connect
 
 BY_NUMBER = """
-SELECT title, tags, frontend_id, difficulty, failed_attempts, summary, code
+SELECT title, tags, frontend_id, difficulty, failed_attempts, total_attempts, summary, code
 FROM solutions
 WHERE frontend_id = ANY(%(numbers)s)
 ORDER BY array_position(%(numbers)s, frontend_id)

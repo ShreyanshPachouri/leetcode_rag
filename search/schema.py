@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS solutions (
     code            TEXT NOT NULL,
     embedding       vector(768)
 );
+ALTER TABLE solutions ADD COLUMN IF NOT EXISTS total_attempts INTEGER;
 """
 
 if __name__ == "__main__":

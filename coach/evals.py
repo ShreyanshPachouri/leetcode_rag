@@ -15,6 +15,10 @@ def solved_count(tag: str) -> int:
     with connect() as conn:
         return conn.execute("SELECT count(*) FROM solutions WHERE %s = ANY(tags)", [tag]).fetchone()[0]
 
+def total_attempts(number: int) -> int:
+    with connect() as conn:
+        return conn.execute("SELECT total_attempts FROM solutions WHERE frontend_id = %s", [str(number)]).fetchone()[0]
+
 def weakest_topics() -> list[str]:
     weak = get_weak_topics()
     if weak["on_both"]:
@@ -33,12 +37,11 @@ def check_plan(answer, topics: list[str], count: int, difficulty: str | None = N
         mistakes.append(f"not all {difficulty}")
     return mistakes
 
-def check_count(answer, tag: str) -> list[str]:
+def check_count(answer, expected: int) -> list[str]:
     if not isinstance(answer, str):
         return ["no text answer"]
-    expected = solved_count(tag)
     if not re.search(rf"\b{expected}\b", answer):
-        return [f"never says {expected} solved"]
+        return [f"never says {expected}"]
     return []
 
 CASES = [
@@ -47,9 +50,11 @@ CASES = [
     ("Give me 3 Medium Trie problems to practise.",
      lambda answer: check_plan(answer, ["Trie"], 3, "Medium")),
     ("How many Binary Search problems have I solved?",
-     lambda answer: check_count(answer, "Binary Search")),
+     lambda answer: check_count(answer, solved_count("Binary Search"))),
     ("How many Two Pointers problems have I solved?",
-     lambda answer: check_count(answer, "Two Pointers")),
+     lambda answer: check_count(answer, solved_count("Two Pointers"))),
+    ("How many total submissions do I have on problem 3?",
+     lambda answer: check_count(answer, total_attempts(3))),
 ]
 
 if __name__ == "__main__":
