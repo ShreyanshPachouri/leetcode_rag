@@ -1,0 +1,40 @@
+[
+  {"id": 1, "supported": true,  "claim": "You had 10 failed attempts on problem 2211."},
+  {"id": 1, "supported": false, "claim": "You had 1 successful submission on problem 2211."},
+  {"id": 1, "supported": false, "claim": "You made 11 attempts in total on problem 2211."},
+  {"id": 2, "supported": true,  "claim": "You had 10 failed attempts on problem 2211."},
+  {"id": 2, "supported": false, "claim": "You had 1 successful submission on problem 2211."},
+  {"id": 2, "supported": false, "claim": "You made 11 attempts in total on problem 2211."},
+
+  {"id": 3, "supported": false, "claim": "Dynamic Programming is a major reason you struggle in contests."},
+  {"id": 3, "supported": true,  "claim": "Dynamic Programming is both an avoided topic and one where you struggle."},
+  {"id": 3, "supported": true,  "claim": "You solved 101 of 602 Dynamic Programming problems, about 17%."},
+  {"id": 3, "supported": true,  "claim": "You solved 22 of 307 Hard Dynamic Programming problems."},
+  {"id": 3, "supported": true, "claim": "Your failed attempts on Dynamic Programming are significantly higher than your average."},
+  {"id": 3, "supported": false, "claim": "Avoiding or struggling with Dynamic Programming makes your contests much harder."},
+
+  {"id": 4, "supported": false, "claim": "Dynamic Programming is a primary reason you struggle in contests."},
+  {"id": 4, "supported": true,  "claim": "Dynamic Programming is your number one trouble spot."},
+  {"id": 4, "supported": true,  "claim": "You solved 101 of 602 Dynamic Programming problems, about 17%."},
+  {"id": 4, "supported": true,  "claim": "You solved 22 of 307 Hard Dynamic Programming problems."},
+  {"id": 4, "supported": true,  "claim": "You average 0.39 extra failed attempts per Dynamic Programming problem."},
+  {"id": 4, "supported": true,  "claim": "Memoization is on your avoided list."},
+  {"id": 4, "supported": false, "claim": "Dynamic Programming and similar topics can stall you under time pressure in contests."},
+
+  {"id": 7, "supported": true,  "claim": "You solved 98 of 203 Tree problems, 48%."},
+  {"id": 7, "supported": true,  "claim": "Your extra failed attempts on Tree are slightly below average, at -0.04."},
+  {"id": 7, "supported": false, "claim": "You handle trees quite comfortably."},
+  {"id": 7, "supported": true,  "claim": "You solved 37 of 152 Graph Theory problems, 24%."},
+  {"id": 7, "supported": false, "claim": "Graph Theory is your weaker area compared with Tree."},
+
+  {"id": 8, "supported": true,  "claim": "You solved 37 of 152 Graph Theory problems, 24%."},
+  {"id": 8, "supported": true,  "claim": "You solved 4 of 80 Hard Graph Theory problems."},
+  {"id": 8, "supported": true,  "claim": "You solved 98 of 203 Tree problems, 48%."},
+  {"id": 8, "supported": true,  "claim": "You solved 6 of 55 Hard Tree problems."},
+  {"id": 8, "supported": true, "claim": "Your Tree progress is significantly stronger than your Graph Theory progress."},
+
+  {"id": 9, "supported": false, "claim": "Dynamic Programming is the topic where you solved the most Hard problems."},
+  {"id": 9, "supported": true,  "claim": "You solved 22 Hard Dynamic Programming problems."},
+  {"id": 10, "supported": false, "claim": "Dynamic Programming is the topic where you solved the most Hard problems."},
+  {"id": 10, "supported": true,  "claim": "You solved 22 of 307 Hard Dynamic Programming problems."}
+]

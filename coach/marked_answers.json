@@ -1,0 +1,2442 @@
+[
+  {
+    "id": 1,
+    "question": "How many total attempts did I make on problem 2211?",
+    "answer": "You made a total of 11 attempts on problem 2211 (10 failed attempts plus 1 successful submission).",
+    "llm_calls": 3,
+    "steps": [
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "text": "2211"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "17",
+              "title": "Letter Combinations of a Phone Number",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "backtracking"
+              ]
+            },
+            {
+              "frontend_id": "496",
+              "title": "Next Greater Element I",
+              "difficulty": "Easy",
+              "failed_attempts": 1,
+              "techniques": [
+                "monotonic stack",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "2501",
+              "title": "Longest Square Streak in an Array",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "1d dp",
+                "sorting",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "3471",
+              "title": "Find the Largest Almost Missing Integer",
+              "difficulty": "Easy",
+              "failed_attempts": 1,
+              "techniques": [
+                "frequency counting",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "788",
+              "title": "Rotated Digits",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "digit manipulation",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "1472",
+              "title": "Design Browser History",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "design",
+                "pointer manipulation"
+              ]
+            },
+            {
+              "frontend_id": "239",
+              "title": "Sliding Window Maximum",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "monotonic deque"
+              ]
+            },
+            {
+              "frontend_id": "232",
+              "title": "Implement Queue using Stacks",
+              "difficulty": "Easy",
+              "failed_attempts": 0,
+              "techniques": [
+                "stack",
+                "design"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "text": "Count Collisions on a Road"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "2211",
+              "title": "Count Collisions on a Road",
+              "difficulty": "Medium",
+              "failed_attempts": 10,
+              "techniques": [
+                "state machine dp"
+              ]
+            },
+            {
+              "frontend_id": "2751",
+              "title": "Robot Collisions",
+              "difficulty": "Hard",
+              "failed_attempts": 0,
+              "techniques": [
+                "stack",
+                "sorting"
+              ]
+            },
+            {
+              "frontend_id": "735",
+              "title": "Asteroid Collision",
+              "difficulty": "Medium",
+              "failed_attempts": 7,
+              "techniques": [
+                "stack"
+              ]
+            },
+            {
+              "frontend_id": "1503",
+              "title": "Last Moment Before All Ants Fall Out of a Plank",
+              "difficulty": "Medium",
+              "failed_attempts": 2,
+              "techniques": [
+                "sorting",
+                "math"
+              ]
+            },
+            {
+              "frontend_id": "1334",
+              "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "weighted shortest path",
+                "heap"
+              ]
+            },
+            {
+              "frontend_id": "1976",
+              "title": "Number of Ways to Arrive at Destination",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "weighted shortest path",
+                "heap"
+              ]
+            },
+            {
+              "frontend_id": "3813",
+              "title": "Vowel-Consonant Score",
+              "difficulty": "Easy",
+              "failed_attempts": 0,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "825",
+              "title": "Friends Of Appropriate Ages",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "frequency counting"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How many total attempts did I make on problem 2211?",
+    "answer": "You made **11 total attempts** on problem 2211 (10 failed attempts plus 1 successful submission).",
+    "llm_calls": 3,
+    "steps": [
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "text": "2211"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "17",
+              "title": "Letter Combinations of a Phone Number",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "backtracking"
+              ]
+            },
+            {
+              "frontend_id": "496",
+              "title": "Next Greater Element I",
+              "difficulty": "Easy",
+              "failed_attempts": 1,
+              "techniques": [
+                "monotonic stack",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "2501",
+              "title": "Longest Square Streak in an Array",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "1d dp",
+                "sorting",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "3471",
+              "title": "Find the Largest Almost Missing Integer",
+              "difficulty": "Easy",
+              "failed_attempts": 1,
+              "techniques": [
+                "frequency counting",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "788",
+              "title": "Rotated Digits",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "digit manipulation",
+                "hash map lookup"
+              ]
+            },
+            {
+              "frontend_id": "1472",
+              "title": "Design Browser History",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "design",
+                "pointer manipulation"
+              ]
+            },
+            {
+              "frontend_id": "239",
+              "title": "Sliding Window Maximum",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "monotonic deque"
+              ]
+            },
+            {
+              "frontend_id": "232",
+              "title": "Implement Queue using Stacks",
+              "difficulty": "Easy",
+              "failed_attempts": 0,
+              "techniques": [
+                "stack",
+                "design"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "text": "Count Collisions on a Road"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "2211",
+              "title": "Count Collisions on a Road",
+              "difficulty": "Medium",
+              "failed_attempts": 10,
+              "techniques": [
+                "state machine dp"
+              ]
+            },
+            {
+              "frontend_id": "2751",
+              "title": "Robot Collisions",
+              "difficulty": "Hard",
+              "failed_attempts": 0,
+              "techniques": [
+                "stack",
+                "sorting"
+              ]
+            },
+            {
+              "frontend_id": "735",
+              "title": "Asteroid Collision",
+              "difficulty": "Medium",
+              "failed_attempts": 7,
+              "techniques": [
+                "stack"
+              ]
+            },
+            {
+              "frontend_id": "1503",
+              "title": "Last Moment Before All Ants Fall Out of a Plank",
+              "difficulty": "Medium",
+              "failed_attempts": 2,
+              "techniques": [
+                "sorting",
+                "math"
+              ]
+            },
+            {
+              "frontend_id": "1334",
+              "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "weighted shortest path",
+                "heap"
+              ]
+            },
+            {
+              "frontend_id": "1976",
+              "title": "Number of Ways to Arrive at Destination",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "weighted shortest path",
+                "heap"
+              ]
+            },
+            {
+              "frontend_id": "3813",
+              "title": "Vowel-Consonant Score",
+              "difficulty": "Easy",
+              "failed_attempts": 0,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "825",
+              "title": "Friends Of Appropriate Ages",
+              "difficulty": "Medium",
+              "failed_attempts": 0,
+              "techniques": [
+                "frequency counting"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Why do I struggle in contests?",
+    "answer": "Looking at your LeetCode profile, a major reason you likely struggle in contests is **Dynamic Programming (DP)**. \n\nDP appears in your history as both a heavily **avoided** topic and one where you **struggle**. Out of 602 available Dynamic Programming problems, you have only solved 101 (about 17%), and within that, only 22 out of 307 Hard DP problems. Furthermore, your failed attempts per DP problem are significantly higher than your baseline average (an extra 0.39 failed attempts per problem). \n\nIn contests, DP problems usually show up as Medium-Hard or Hard questions (often Q3 or Q4). Because DP requires recognizing state transitions, defining subproblems, and handling edge cases quickly under time pressure, avoiding it or struggling with it during practice makes contest performance much harder.\n\nWould you like to target this weak spot with a focused practice plan?",
+    "llm_calls": 4,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "tag": "Dynamic Programming",
+          "solved": 101,
+          "available": 602,
+          "percent": 17,
+          "hard_solved": 22,
+          "hard_available": 307,
+          "extra_failed": 0.39
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "63",
+              "title": "Unique Paths II",
+              "difficulty": "Medium",
+              "failed_attempts": 9,
+              "techniques": [
+                "grid dp"
+              ]
+            },
+            {
+              "frontend_id": "152",
+              "title": "Maximum Product Subarray",
+              "difficulty": "Medium",
+              "failed_attempts": 8,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "198",
+              "title": "House Robber",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "5",
+              "title": "Longest Palindromic Substring",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "53",
+              "title": "Maximum Subarray",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "kadane"
+              ]
+            },
+            {
+              "frontend_id": "55",
+              "title": "Jump Game",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "greedy"
+              ]
+            },
+            {
+              "frontend_id": "3952",
+              "title": "Maximum Total Value of Covered Indices",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "greedy"
+              ]
+            },
+            {
+              "frontend_id": "968",
+              "title": "Binary Tree Cameras",
+              "difficulty": "Hard",
+              "failed_attempts": 4,
+              "techniques": [
+                "tree dfs",
+                "greedy"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Why do I struggle in contests?",
+    "answer": "Based on your LeetCode history, a primary reason you struggle in contests is related to your performance and engagement with **Dynamic Programming (DP)**. \n\nLooking at your stats:\n* **Dynamic Programming** is your number one trouble spot, appearing in both your **struggled** and **avoided** lists (`on_both`).\n* You have solved **101** problems out of **602** available in Dynamic Programming (about **17%** completion).\n* Out of **307** Hard DP problems available, you have only solved **22**.\n* When you attempt DP problems, you average **0.39** extra failed attempts per problem compared to your difficulty average.\n\nContests frequently feature DP or related advanced algorithmic techniques (like Memoization, which is also on your avoided list) in the Medium-Hard sections (usually Q3 or Q4), which can stall your progress under time pressure.\n\nWould you like me to put together a targeted practice plan to help you build up your DP skills?",
+    "llm_calls": 4,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "tag": "Dynamic Programming",
+          "solved": 101,
+          "available": 602,
+          "percent": 17,
+          "hard_solved": 22,
+          "hard_available": 307,
+          "extra_failed": 0.39
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "63",
+              "title": "Unique Paths II",
+              "difficulty": "Medium",
+              "failed_attempts": 9,
+              "techniques": [
+                "grid dp"
+              ]
+            },
+            {
+              "frontend_id": "152",
+              "title": "Maximum Product Subarray",
+              "difficulty": "Medium",
+              "failed_attempts": 8,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "198",
+              "title": "House Robber",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "5",
+              "title": "Longest Palindromic Substring",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "linear scan"
+              ]
+            },
+            {
+              "frontend_id": "53",
+              "title": "Maximum Subarray",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "kadane"
+              ]
+            },
+            {
+              "frontend_id": "55",
+              "title": "Jump Game",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "greedy"
+              ]
+            },
+            {
+              "frontend_id": "3952",
+              "title": "Maximum Total Value of Covered Indices",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "greedy"
+              ]
+            },
+            {
+              "frontend_id": "968",
+              "title": "Binary Tree Cameras",
+              "difficulty": "Hard",
+              "failed_attempts": 4,
+              "techniques": [
+                "tree dfs",
+                "greedy"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Am I good enough in BFS? How to improve further?",
+    "answer": {
+      "topic": "Breadth-First Search",
+      "problems": [
+        {
+          "number": 133,
+          "title": "Clone Graph",
+          "slug": "clone-graph",
+          "difficulty": "Medium",
+          "reason": "Great for practicing graph cloning and managing visited maps in a BFS traversal."
+        },
+        {
+          "number": 310,
+          "title": "Minimum Height Trees",
+          "slug": "minimum-height-trees",
+          "difficulty": "Medium",
+          "reason": "Builds intuition for topological-style BFS (peeling leaves) on trees/graphs."
+        },
+        {
+          "number": 399,
+          "title": "Evaluate Division",
+          "slug": "evaluate-division",
+          "difficulty": "Medium",
+          "reason": "Helps you practice graph modeling and path-finding/BFS on equations and divisions."
+        },
+        {
+          "number": 886,
+          "title": "Possible Bipartition",
+          "slug": "possible-bipartition",
+          "difficulty": "Medium",
+          "reason": "Excellent for practicing 2-coloring / bipartition checks using BFS."
+        }
+      ]
+    },
+    "llm_calls": 4,
+    "steps": [
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "tag": "Breadth-First Search",
+          "solved": 112,
+          "available": 204,
+          "percent": 55,
+          "hard_solved": 9,
+          "hard_available": 60,
+          "extra_failed": -0.3
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "130",
+              "title": "Surrounded Regions",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "112",
+              "title": "Path Sum",
+              "difficulty": "Easy",
+              "failed_attempts": 5,
+              "techniques": [
+                "tree dfs"
+              ]
+            },
+            {
+              "frontend_id": "3528",
+              "title": "Unit Conversion I",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "322",
+              "title": "Coin Change",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "knapsack",
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "1319",
+              "title": "Number of Operations to Make Network Connected",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "1091",
+              "title": "Shortest Path in Binary Matrix",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "1311",
+              "title": "Get Watched Videos by Your Friends",
+              "difficulty": "Medium",
+              "failed_attempts": 3,
+              "techniques": [
+                "graph bfs",
+                "frequency counting",
+                "sorting"
+              ]
+            },
+            {
+              "frontend_id": "934",
+              "title": "Shortest Bridge",
+              "difficulty": "Medium",
+              "failed_attempts": 3,
+              "techniques": [
+                "multi-source bfs",
+                "graph dfs"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_unsolved_problems",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "unsolved": [
+            {
+              "frontend_id": "463",
+              "title": "Island Perimeter",
+              "difficulty": "Easy",
+              "tags": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Matrix"
+              ]
+            },
+            {
+              "frontend_id": "617",
+              "title": "Merge Two Binary Trees",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "783",
+              "title": "Minimum Distance Between BST Nodes",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Search Tree",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "965",
+              "title": "Univalued Binary Tree",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "1379",
+              "title": "Find a Corresponding Node of a Binary Tree in a Clone of That Tree",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "133",
+              "title": "Clone Graph",
+              "difficulty": "Medium",
+              "tags": [
+                "Hash Table",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Graph Theory"
+              ]
+            },
+            {
+              "frontend_id": "279",
+              "title": "Perfect Squares",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Dynamic Programming",
+                "Breadth-First Search",
+                "Knapsack Problem",
+                "Complete Knapsack"
+              ]
+            },
+            {
+              "frontend_id": "310",
+              "title": "Minimum Height Trees",
+              "difficulty": "Medium",
+              "tags": [
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Graph Theory",
+                "Topological Sort"
+              ]
+            },
+            {
+              "frontend_id": "365",
+              "title": "Water and Jug Problem",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "B\u00e9zout's Lemma",
+                "Euclidean Algorithm",
+                "Greatest Common Divisor",
+                "Extended Euclidean Algorithm"
+              ]
+            },
+            {
+              "frontend_id": "399",
+              "title": "Evaluate Division",
+              "difficulty": "Medium",
+              "tags": [
+                "Array",
+                "String",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find",
+                "Graph Theory",
+                "Shortest Path",
+                "Bellman\u2013Ford Algorithm",
+                "Floyd\u2013Warshall Algorithm"
+              ]
+            },
+            {
+              "frontend_id": "449",
+              "title": "Serialize and Deserialize BST",
+              "difficulty": "Medium",
+              "tags": [
+                "String",
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Design",
+                "Binary Search Tree",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "529",
+              "title": "Minesweeper",
+              "difficulty": "Medium",
+              "tags": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Matrix"
+              ]
+            },
+            {
+              "frontend_id": "655",
+              "title": "Print Binary Tree",
+              "difficulty": "Medium",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "672",
+              "title": "Bulb Switcher II",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Bit Manipulation",
+                "Depth-First Search",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "frontend_id": "886",
+              "title": "Possible Bipartition",
+              "difficulty": "Medium",
+              "tags": [
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find",
+                "Graph Theory",
+                "Graph Coloring",
+                "Bipartite Graph"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "submit_plan",
+        "args": {
+          "topic": "Breadth-First Search",
+          "problems": [
+            {
+              "number": 133,
+              "reason": "Great for practicing graph cloning and managing visited maps in a BFS traversal."
+            },
+            {
+              "reason": "Builds intuition for topological-style BFS (peeling leaves) on trees/graphs.",
+              "number": 310
+            },
+            {
+              "number": 399,
+              "reason": "Helps you practice graph modeling and path-finding/BFS on equations and divisions."
+            },
+            {
+              "number": 886,
+              "reason": "Excellent for practicing 2-coloring / bipartition checks using BFS."
+            }
+          ]
+        },
+        "result": {
+          "topic": "Breadth-First Search",
+          "problems": [
+            {
+              "number": 133,
+              "title": "Clone Graph",
+              "slug": "clone-graph",
+              "difficulty": "Medium",
+              "reason": "Great for practicing graph cloning and managing visited maps in a BFS traversal."
+            },
+            {
+              "number": 310,
+              "title": "Minimum Height Trees",
+              "slug": "minimum-height-trees",
+              "difficulty": "Medium",
+              "reason": "Builds intuition for topological-style BFS (peeling leaves) on trees/graphs."
+            },
+            {
+              "number": 399,
+              "title": "Evaluate Division",
+              "slug": "evaluate-division",
+              "difficulty": "Medium",
+              "reason": "Helps you practice graph modeling and path-finding/BFS on equations and divisions."
+            },
+            {
+              "number": 886,
+              "title": "Possible Bipartition",
+              "slug": "possible-bipartition",
+              "difficulty": "Medium",
+              "reason": "Excellent for practicing 2-coloring / bipartition checks using BFS."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Am I good enough in BFS? How to improve further?",
+    "answer": {
+      "topic": "Breadth-First Search",
+      "problems": [
+        {
+          "number": 463,
+          "title": "Island Perimeter",
+          "slug": "island-perimeter",
+          "difficulty": "Easy",
+          "reason": "Great for practicing basic grid traversal and edge-counting via BFS."
+        },
+        {
+          "number": 133,
+          "title": "Clone Graph",
+          "slug": "clone-graph",
+          "difficulty": "Medium",
+          "reason": "A classic graph clone problem that tests your ability to map visited nodes in BFS."
+        },
+        {
+          "number": 310,
+          "title": "Minimum Height Trees",
+          "slug": "minimum-height-trees",
+          "difficulty": "Medium",
+          "reason": "An advanced Medium problem using BFS/Topological sort to find tree centers by stripping leaf nodes layer by layer."
+        }
+      ]
+    },
+    "llm_calls": 4,
+    "steps": [
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "tag": "Breadth-First Search",
+          "solved": 112,
+          "available": 204,
+          "percent": 55,
+          "hard_solved": 9,
+          "hard_available": 60,
+          "extra_failed": -0.3
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "130",
+              "title": "Surrounded Regions",
+              "difficulty": "Medium",
+              "failed_attempts": 6,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "112",
+              "title": "Path Sum",
+              "difficulty": "Easy",
+              "failed_attempts": 5,
+              "techniques": [
+                "tree dfs"
+              ]
+            },
+            {
+              "frontend_id": "3528",
+              "title": "Unit Conversion I",
+              "difficulty": "Medium",
+              "failed_attempts": 5,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "322",
+              "title": "Coin Change",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "knapsack",
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "1319",
+              "title": "Number of Operations to Make Network Connected",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "1091",
+              "title": "Shortest Path in Binary Matrix",
+              "difficulty": "Medium",
+              "failed_attempts": 4,
+              "techniques": [
+                "graph bfs"
+              ]
+            },
+            {
+              "frontend_id": "1311",
+              "title": "Get Watched Videos by Your Friends",
+              "difficulty": "Medium",
+              "failed_attempts": 3,
+              "techniques": [
+                "graph bfs",
+                "frequency counting",
+                "sorting"
+              ]
+            },
+            {
+              "frontend_id": "934",
+              "title": "Shortest Bridge",
+              "difficulty": "Medium",
+              "failed_attempts": 3,
+              "techniques": [
+                "multi-source bfs",
+                "graph dfs"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_unsolved_problems",
+        "args": {
+          "tag": "Breadth-First Search"
+        },
+        "result": {
+          "unsolved": [
+            {
+              "frontend_id": "463",
+              "title": "Island Perimeter",
+              "difficulty": "Easy",
+              "tags": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Matrix"
+              ]
+            },
+            {
+              "frontend_id": "617",
+              "title": "Merge Two Binary Trees",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "783",
+              "title": "Minimum Distance Between BST Nodes",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Search Tree",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "965",
+              "title": "Univalued Binary Tree",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "1379",
+              "title": "Find a Corresponding Node of a Binary Tree in a Clone of That Tree",
+              "difficulty": "Easy",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "133",
+              "title": "Clone Graph",
+              "difficulty": "Medium",
+              "tags": [
+                "Hash Table",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Graph Theory"
+              ]
+            },
+            {
+              "frontend_id": "279",
+              "title": "Perfect Squares",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Dynamic Programming",
+                "Breadth-First Search",
+                "Knapsack Problem",
+                "Complete Knapsack"
+              ]
+            },
+            {
+              "frontend_id": "310",
+              "title": "Minimum Height Trees",
+              "difficulty": "Medium",
+              "tags": [
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Graph Theory",
+                "Topological Sort"
+              ]
+            },
+            {
+              "frontend_id": "365",
+              "title": "Water and Jug Problem",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "B\u00e9zout's Lemma",
+                "Euclidean Algorithm",
+                "Greatest Common Divisor",
+                "Extended Euclidean Algorithm"
+              ]
+            },
+            {
+              "frontend_id": "399",
+              "title": "Evaluate Division",
+              "difficulty": "Medium",
+              "tags": [
+                "Array",
+                "String",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find",
+                "Graph Theory",
+                "Shortest Path",
+                "Bellman\u2013Ford Algorithm",
+                "Floyd\u2013Warshall Algorithm"
+              ]
+            },
+            {
+              "frontend_id": "449",
+              "title": "Serialize and Deserialize BST",
+              "difficulty": "Medium",
+              "tags": [
+                "String",
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Design",
+                "Binary Search Tree",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "529",
+              "title": "Minesweeper",
+              "difficulty": "Medium",
+              "tags": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Matrix"
+              ]
+            },
+            {
+              "frontend_id": "655",
+              "title": "Print Binary Tree",
+              "difficulty": "Medium",
+              "tags": [
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Binary Tree"
+              ]
+            },
+            {
+              "frontend_id": "672",
+              "title": "Bulb Switcher II",
+              "difficulty": "Medium",
+              "tags": [
+                "Math",
+                "Bit Manipulation",
+                "Depth-First Search",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "frontend_id": "886",
+              "title": "Possible Bipartition",
+              "difficulty": "Medium",
+              "tags": [
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find",
+                "Graph Theory",
+                "Graph Coloring",
+                "Bipartite Graph"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "submit_plan",
+        "args": {
+          "problems": [
+            {
+              "reason": "Great for practicing basic grid traversal and edge-counting via BFS.",
+              "number": 463
+            },
+            {
+              "number": 133,
+              "reason": "A classic graph clone problem that tests your ability to map visited nodes in BFS."
+            },
+            {
+              "number": 310,
+              "reason": "An advanced Medium problem using BFS/Topological sort to find tree centers by stripping leaf nodes layer by layer."
+            }
+          ],
+          "topic": "Breadth-First Search"
+        },
+        "result": {
+          "topic": "Breadth-First Search",
+          "problems": [
+            {
+              "number": 463,
+              "title": "Island Perimeter",
+              "slug": "island-perimeter",
+              "difficulty": "Easy",
+              "reason": "Great for practicing basic grid traversal and edge-counting via BFS."
+            },
+            {
+              "number": 133,
+              "title": "Clone Graph",
+              "slug": "clone-graph",
+              "difficulty": "Medium",
+              "reason": "A classic graph clone problem that tests your ability to map visited nodes in BFS."
+            },
+            {
+              "number": 310,
+              "title": "Minimum Height Trees",
+              "slug": "minimum-height-trees",
+              "difficulty": "Medium",
+              "reason": "An advanced Medium problem using BFS/Topological sort to find tree centers by stripping leaf nodes layer by layer."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What should I focus on more between graphs and trees?",
+    "answer": "Based on your LeetCode history, you should definitely focus more on **Graph Theory**. \n\nHere is how your stats compare between the two:\n* **Tree**: You have solved 98 out of 203 available problems (48% completion rate), and your extra failed attempts are actually slightly below average (-0.04), meaning you handle trees quite comfortably.\n* **Graph Theory**: You have only solved 37 out of 152 available problems (24% completion rate). \n\nSince trees are a specialized, acyclic subset of graphs, strengthening your foundational Graph Theory skills will naturally reinforce your tree knowledge while shoring up your weaker area.",
+    "llm_calls": 5,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graph"
+        },
+        "result": {
+          "error": "ValueError('there is no topic called Graph')"
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Tree"
+        },
+        "result": {
+          "tag": "Tree",
+          "solved": 98,
+          "available": 203,
+          "percent": 48,
+          "hard_solved": 6,
+          "hard_available": 55,
+          "extra_failed": -0.04
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graphs"
+        },
+        "result": {
+          "error": "ValueError('there is no topic called Graphs')"
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graph Theory"
+        },
+        "result": {
+          "tag": "Graph Theory",
+          "solved": 37,
+          "available": 152,
+          "percent": 24,
+          "hard_solved": 4,
+          "hard_available": 80,
+          "extra_failed": -0.41
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What should I focus on more between graphs and trees?",
+    "answer": "Based on your LeetCode history, you should definitely focus more on **Graph Theory** over Trees. \n\nHere is how your stats compare between the two:\n* **Graph Theory:** You have solved 37 out of 152 available problems (only **24%** completion), and you have only solved 4 hard problems out of 80 available.\n* **Tree:** You have solved 98 out of 203 available problems (**48%** completion), with 6 hard problems solved out of 55.\n\nYour Tree progress is significantly stronger and more complete, whereas your Graph Theory progress has plenty of room for improvement.",
+    "llm_calls": 5,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graph"
+        },
+        "result": {
+          "error": "ValueError('there is no topic called Graph')"
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Tree"
+        },
+        "result": {
+          "tag": "Tree",
+          "solved": 98,
+          "available": 203,
+          "percent": 48,
+          "hard_solved": 6,
+          "hard_available": 55,
+          "extra_failed": -0.04
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graphs"
+        },
+        "result": {
+          "error": "ValueError('there is no topic called Graphs')"
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Graph Theory"
+        },
+        "result": {
+          "tag": "Graph Theory",
+          "solved": 37,
+          "available": 152,
+          "percent": 24,
+          "hard_solved": 4,
+          "hard_available": 80,
+          "extra_failed": -0.41
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Which topic is the one in which I have solved the most hards?",
+    "answer": "The topic in which you have solved the most hard problems is **Dynamic Programming**, with **22** hard problems solved.",
+    "llm_calls": 4,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_my_solutions",
+        "args": {
+          "tag": "Dynamic Programming",
+          "difficulty": "Hard"
+        },
+        "result": {
+          "solved": [
+            {
+              "frontend_id": "968",
+              "title": "Binary Tree Cameras",
+              "difficulty": "Hard",
+              "failed_attempts": 4,
+              "techniques": [
+                "tree dfs",
+                "greedy"
+              ]
+            },
+            {
+              "frontend_id": "124",
+              "title": "Binary Tree Maximum Path Sum",
+              "difficulty": "Hard",
+              "failed_attempts": 2,
+              "techniques": [
+                "tree dfs"
+              ]
+            },
+            {
+              "frontend_id": "42",
+              "title": "Trapping Rain Water",
+              "difficulty": "Hard",
+              "failed_attempts": 2,
+              "techniques": [
+                "prefix sum"
+              ]
+            },
+            {
+              "frontend_id": "188",
+              "title": "Best Time to Buy and Sell Stock IV",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "3068",
+              "title": "Find the Maximum Sum of Node Values",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "greedy",
+                "math"
+              ]
+            },
+            {
+              "frontend_id": "403",
+              "title": "Frog Jump",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "graph bfs",
+                "hash set"
+              ]
+            },
+            {
+              "frontend_id": "85",
+              "title": "Maximal Rectangle",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "monotonic stack",
+                "1d dp"
+              ]
+            },
+            {
+              "frontend_id": "1312",
+              "title": "Minimum Insertion Steps to Make a String Palindrome",
+              "difficulty": "Hard",
+              "failed_attempts": 1,
+              "techniques": [
+                "subsequence dp",
+                "string building"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "tag": "Dynamic Programming",
+          "solved": 101,
+          "available": 602,
+          "percent": 17,
+          "hard_solved": 22,
+          "hard_available": 307,
+          "extra_failed": 0.39
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Which topic is the one in which I have solved the most hards?",
+    "answer": "The topic in which you have solved the most hards is **Dynamic Programming**, with **22** hard problems solved out of **307** available.",
+    "llm_calls": 3,
+    "steps": [
+      {
+        "tool": "get_weak_topics",
+        "args": {},
+        "result": {
+          "on_both": [
+            "Dynamic Programming"
+          ],
+          "struggled": [
+            {
+              "tag": "String Matching",
+              "solved": 13,
+              "extra_failed": 0.72
+            },
+            {
+              "tag": "Trie",
+              "solved": 11,
+              "extra_failed": 0.41
+            },
+            {
+              "tag": "Binary Search",
+              "solved": 94,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "extra_failed": 0.39
+            },
+            {
+              "tag": "Sliding Window",
+              "solved": 61,
+              "extra_failed": 0.34
+            },
+            {
+              "tag": "Monotonic Stack",
+              "solved": 21,
+              "extra_failed": 0.31
+            },
+            {
+              "tag": "Binary Search Tree",
+              "solved": 20,
+              "extra_failed": 0.29
+            },
+            {
+              "tag": "Greedy",
+              "solved": 183,
+              "extra_failed": 0.23
+            },
+            {
+              "tag": "Number Theory",
+              "solved": 29,
+              "extra_failed": 0.21
+            },
+            {
+              "tag": "Divide and Conquer",
+              "solved": 26,
+              "extra_failed": 0.18
+            }
+          ],
+          "avoided": [
+            {
+              "tag": "Bitmask",
+              "solved": 1,
+              "available": 48,
+              "percent": 2,
+              "hard_solved": 1,
+              "hard_available": 35
+            },
+            {
+              "tag": "Segment Tree",
+              "solved": 7,
+              "available": 76,
+              "percent": 9,
+              "hard_solved": 2,
+              "hard_available": 59
+            },
+            {
+              "tag": "Memoization",
+              "solved": 4,
+              "available": 43,
+              "percent": 9,
+              "hard_solved": 0,
+              "hard_available": 29
+            },
+            {
+              "tag": "Binary Indexed Tree",
+              "solved": 5,
+              "available": 45,
+              "percent": 11,
+              "hard_solved": 2,
+              "hard_available": 34
+            },
+            {
+              "tag": "Ordered Set",
+              "solved": 8,
+              "available": 66,
+              "percent": 12,
+              "hard_solved": 2,
+              "hard_available": 39
+            },
+            {
+              "tag": "Combinatorics",
+              "solved": 7,
+              "available": 57,
+              "percent": 12,
+              "hard_solved": 0,
+              "hard_available": 37
+            },
+            {
+              "tag": "Euclidean Algorithm",
+              "solved": 3,
+              "available": 22,
+              "percent": 14,
+              "hard_solved": 0,
+              "hard_available": 12
+            },
+            {
+              "tag": "Rolling Hash",
+              "solved": 4,
+              "available": 27,
+              "percent": 15,
+              "hard_solved": 0,
+              "hard_available": 17
+            },
+            {
+              "tag": "Greatest Common Divisor",
+              "solved": 4,
+              "available": 24,
+              "percent": 17,
+              "hard_solved": 1,
+              "hard_available": 13
+            },
+            {
+              "tag": "Dynamic Programming",
+              "solved": 101,
+              "available": 602,
+              "percent": 17,
+              "hard_solved": 22,
+              "hard_available": 307
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_topic_stats",
+        "args": {
+          "tag": "Dynamic Programming"
+        },
+        "result": {
+          "tag": "Dynamic Programming",
+          "solved": 101,
+          "available": 602,
+          "percent": 17,
+          "hard_solved": 22,
+          "hard_available": 307,
+          "extra_failed": 0.39
+        }
+      }
+    ]
+  }
+]
