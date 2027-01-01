@@ -7,6 +7,7 @@ from pathlib import Path
 from agent import run
 from tools import get_weak_topics
 from pg import connect
+from weak import avoided_topics
 
 OUT = Path("data/coach_runs.json")
 SECONDS_PER_CALL = 5  # the free tier allows 15 calls a minute
@@ -44,6 +45,14 @@ def check_count(answer, expected: int) -> list[str]:
         return [f"never says {expected}"]
     return []
 
+def check_most_hards(answer) -> list[str]:
+    if not isinstance(answer, str):
+        return ["no text answer"]
+    top = max(avoided_topics(limit=1000), key=lambda row: row["hard_solved"])
+    if top["tag"] not in answer:
+        return [f"never says {top['tag']}"]
+    return check_count(answer, top["hard_solved"])
+
 CASES = [
     ("Find my weakest pattern and give me a 5-problem plan.",
      lambda answer: check_plan(answer, weakest_topics(), 5)),
@@ -54,7 +63,8 @@ CASES = [
     ("How many Two Pointers problems have I solved?",
      lambda answer: check_count(answer, solved_count("Two Pointers"))),
     ("How many total submissions do I have on problem 3?",
-     lambda answer: check_count(answer, total_attempts(3))),
+    lambda answer: check_count(answer, total_attempts(3))),
+    ("Which topic have I solved the most Hard problems in?", check_most_hards),
 ]
 
 if __name__ == "__main__":
