@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 from agent import run
+from graphs import graph_stats
 from tools import get_weak_topics
 from pg import connect
 from weak import avoided_topics
@@ -53,6 +54,9 @@ def check_most_hards(answer) -> list[str]:
         return [f"never says {top['tag']}"]
     return check_count(answer, top["hard_solved"])
 
+def check_graphs_or_trees(answer) -> list[str]:
+    return check_count(answer, graph_stats()["solved"]) + check_count(answer, solved_count("Tree"))
+
 CASES = [
     ("Find my weakest pattern and give me a 5-problem plan.",
      lambda answer: check_plan(answer, weakest_topics(), 5)),
@@ -65,6 +69,7 @@ CASES = [
     ("How many total submissions do I have on problem 3?",
     lambda answer: check_count(answer, total_attempts(3))),
     ("Which topic have I solved the most Hard problems in?", check_most_hards),
+    ("What should I focus on more between graphs and trees?", check_graphs_or_trees),
 ]
 
 if __name__ == "__main__":

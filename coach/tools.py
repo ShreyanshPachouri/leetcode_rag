@@ -4,6 +4,7 @@ from typing import Literal
 sys.path.append("search")
 
 from browse import browse
+from graphs import graph_stats
 from plan import submit_plan
 from search import search
 from unsolved import unsolved
@@ -26,10 +27,18 @@ def get_weak_topics() -> dict:
 
 def get_topic_stats(tag: str) -> dict:
     """Get the user's totals for one topic, whether or not it is a weak one.
+    extra_failed is the extra failed attempts per problem, compared with their average for
+    that difficulty. Above 0 means they fail more than usual, and below 0 means they fail
+    less, so the lower number is the better one. Between -0.1 and 0.1 is about average.
 
     Args:
-        tag: the exact LeetCode topic, such as "Two Pointers".
+        tag: the exact LeetCode topic, such as "Two Pointers". For graphs in general, use
+            "Graphs", which also counts BFS, DFS and Union-Find problems that are not on
+            trees. Only this tool accepts "Graphs". Other tools need "Graph Theory".
     """
+    if tag == "Graphs":
+        return graph_stats()
+    
     struggled = {row["tag"]: row for row in struggled_topics(min_solved=1, limit=1000)}
     avoided = {row["tag"]: row for row in avoided_topics(min_available=1, limit=1000)}
     if tag not in avoided:
