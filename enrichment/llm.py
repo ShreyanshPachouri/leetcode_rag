@@ -7,7 +7,8 @@ from google.genai import types
 
 load_dotenv()
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+FLASH_LITE = "gemini-3.5-flash-lite"
+MODEL = os.environ.get("GEMINI_MODEL", FLASH_LITE)
 TIMEOUT_SECONDS = int(os.environ.get("GEMINI_TIMEOUT", "30"))
 
 client = genai.Client(
@@ -21,10 +22,11 @@ client = genai.Client(
 class BadAnswer(ValueError):
     """The LLM kept giving answers in the wrong shape."""
 
-def generate_json(prompt: str) -> dict:
+def generate_json(prompt: str, model: str = MODEL) -> dict:
     response = client.models.generate_content(
-        model=MODEL,
-        contents=prompt,
+        model=model,
+         contents=prompt,
         config={"response_mime_type": "application/json"},
     )
+    
     return json.loads(response.text)
